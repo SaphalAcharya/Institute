@@ -1,0 +1,33 @@
+import {
+  Award,
+  BookOpen,
+  CalendarDays,
+  Check,
+  Coffee,
+  Croissant,
+  FileText,
+  LayoutDashboard,
+  Search,
+  Sparkles,
+  Users,
+} from "lucide-react";
+
+export const dashboardNav = [
+  ["Overview", "/dashboard", LayoutDashboard],
+  ["Courses", "/dashboard/courses", BookOpen],
+  ["Students", "/dashboard/students", Users],
+  ["Course notes", "/dashboard/course-notes", FileText],
+  ["Admissions", "/dashboard/admissions", CalendarDays],
+  ["Trainers", "/dashboard/trainers", Award],
+  ["Staff accounts", "/dashboard/staff", Users],
+  ["Batches", "/dashboard/batches", CalendarDays],
+  ["Schedule", "/dashboard/sessions", CalendarDays],
+  ["Attendance", "/dashboard/attendance", Check],
+  ["Payments", "/dashboard/payments", Coffee],
+  ["Assessments", "/dashboard/assessments", BookOpen],
+  ["Certificates", "/dashboard/certificates", Award],
+  ["Announcements", "/dashboard/announcements", Sparkles],
+  ["Gallery", "/dashboard/gallery", Croissant],
+  ["Student stories", "/dashboard/testimonials", Sparkles],
+  ["Enquiries", "/dashboard/inquiries", Search],
+];

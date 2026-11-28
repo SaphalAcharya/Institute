@@ -1,0 +1,763 @@
+.editorial-page {
+  overflow: hidden;
+}
+.page-intro {
+  min-height: 0;
+  padding: clamp(54px, 7vw, 86px) 7% 56px;
+}
+.page-intro-heading {
+  margin-bottom: 0;
+}
+.page-intro-heading h1 {
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.page-intro-heading p {
+  max-width: 610px;
+}
+.image-story {
+  max-width: 1200px;
+  margin: 12px auto 82px;
+  padding: 0 6%;
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  gap: clamp(36px, 7vw, 92px);
+  align-items: center;
+}
+.image-story-right .image-story-photo {
+  order: 2;
+}
+.image-story-photo {
+  height: clamp(300px, 38vw, 460px);
+  overflow: hidden;
+  background: #e8ded1;
+}
+.image-story-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.image-story-copy {
+  max-width: 470px;
+}
+.image-story-copy h2,
+.catalog-intro h2,
+.map-section h2 {
+  font-size: clamp(36px, 4.4vw, 55px);
+  line-height: 1.13;
+  margin: 13px 0 17px;
+}
+.image-story-copy p,
+.catalog-intro p,
+.map-section p {
+  color: #766d63;
+  font-size: 12px;
+  line-height: 1.9;
+  margin-bottom: 22px;
+}
+.feature-section,
+.topic-section,
+.catalog-section,
+.program-course-section,
+.gallery-page-section {
+  padding: 72px 8%;
+  background: #f0e9df;
+}
+.feature-section .section-heading,
+.topic-section .catalog-intro {
+  max-width: 1120px;
+  margin: 0 auto 30px;
+}
+.feature-section .section-heading h2 {
+  max-width: 650px;
+}
+.feature-grid {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.feature-card {
+  min-height: 190px;
+  padding: 25px;
+  background: #faf8f4;
+  border: 1px solid #e8dfd4;
+}
+.feature-card > svg {
+  width: 21px;
+  height: 21px;
+  color: #a9704b;
+  margin: 18px 0 4px;
+}
+.feature-index {
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  color: #a47653;
+}
+.feature-card h3,
+.topic-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 10px 0;
+}
+.feature-card p,
+.topic-card p {
+  color: #786f65;
+  font-size: 11px;
+  line-height: 1.8;
+}
+.topic-grid {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.topic-card {
+  background: #faf8f4;
+}
+.topic-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+.topic-card > div {
+  padding: 20px 21px 24px;
+}
+.catalog-section {
+  background: #f7f3ed;
+}
+.catalog-intro {
+  max-width: 1120px;
+  margin: 0 auto 27px;
+}
+.catalog-intro h2 {
+  max-width: 680px;
+}
+.catalog-intro p {
+  max-width: 570px;
+}
+.catalog-section .course-grid,
+.program-course-section .course-grid {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+.program-course-section {
+  background: #fff;
+}
+.course-details-section {
+  padding: 0 8% 82px;
+}
+.course-detail-card {
+  max-width: 1060px;
+  margin: auto;
+  background: #fff;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  box-shadow: 0 16px 50px #483b2f0c;
+}
+.course-detail-image {
+  min-height: 390px;
+}
+.course-detail-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.course-detail-content {
+  padding: clamp(24px, 4vw, 45px);
+  align-self: center;
+}
+.course-detail-content h2 {
+  font-size: 31px;
+  margin: 0 0 12px;
+}
+.course-detail-content > p {
+  font-size: 12px;
+  color: #766d63;
+  line-height: 1.85;
+}
+.course-detail-facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+  margin: 23px 0;
+}
+.course-detail-facts div {
+  padding: 13px;
+  background: #f7f3ed;
+}
+.course-detail-facts small,
+.course-detail-facts strong {
+  display: block;
+}
+.course-detail-facts small {
+  color: #8e7c68;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 6px;
+}
+.course-detail-facts strong {
+  font-size: 12px;
+}
+.course-syllabus {
+  border-top: 1px solid #e7ded3;
+  padding-top: 18px;
+}
+.course-syllabus h3 {
+  font-family: "Playfair Display", serif;
+  font-weight: 500;
+  font-size: 18px;
+  margin-bottom: 9px;
+}
+.course-syllabus p {
+  font-size: 11px;
+  line-height: 1.8;
+  color: #766d63;
+}
+.editorial-cta {
+  position: relative;
+  overflow: hidden;
+  padding: 74px 20px;
+  background: #483b2f;
+  color: #fff;
+  text-align: center;
+}
+.editorial-cta .section-kicker {
+  justify-content: center;
+  color: #ccb39b;
+}
+.editorial-cta h2 {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  margin: 0 auto 24px;
+  font-size: clamp(36px, 5vw, 57px);
+  line-height: 1.16;
+}
+.editorial-cta h2 em {
+  color: #d1a783;
+}
+.editorial-cta > p {
+  position: relative;
+  z-index: 1;
+  max-width: 520px;
+  margin: 0 auto 22px;
+  color: #e0d5c9;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.editorial-cta .button {
+  position: relative;
+  z-index: 1;
+}
+.cta-watermark {
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  right: 5%;
+  top: 10%;
+  color: #ffffff0c;
+  stroke-width: 0.7;
+}
+.gallery-page-section {
+  background: #f7f3ed;
+  padding-top: 12px;
+}
+.category-filter {
+  max-width: 1000px;
+  margin: 0 auto 25px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.category-filter button {
+  border: 1px solid #d9cfc2;
+  background: transparent;
+  color: #66594c;
+  padding: 9px 13px;
+  font-size: 10px;
+  text-transform: capitalize;
+}
+.category-filter button.selected,
+.category-filter button:hover {
+  background: #483b2f;
+  border-color: #483b2f;
+  color: #fff;
+}
+.gallery-grid figcaption {
+  display: grid;
+  gap: 4px;
+}
+.gallery-grid figcaption b {
+  font-weight: 500;
+}
+.gallery-grid figcaption span {
+  font:
+    10px "DM Sans",
+    sans-serif;
+  line-height: 1.5;
+  color: #f1e8df;
+}
+.admission-steps {
+  max-width: 1050px;
+  margin: 74px auto 0;
+  padding: 0 7% 76px;
+}
+.admission-steps > div {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.admission-steps article {
+  border-top: 1px solid #d6c9ba;
+  padding-top: 17px;
+}
+.admission-steps article > b {
+  color: #a9704b;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+}
+.admission-steps h3 {
+  font:
+    500 20px "Playfair Display",
+    serif;
+  margin: 13px 0 8px;
+}
+.admission-steps p {
+  font-size: 11px;
+  color: #786f65;
+  line-height: 1.8;
+}
+.field-helper {
+  font-size: 10px;
+  color: #83776b;
+  line-height: 1.5;
+}
+.contact-grid {
+  padding: 0 20px;
+}
+.map-section {
+  max-width: 1060px;
+  margin: 75px auto 88px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  align-items: center;
+  gap: 40px;
+}
+.map-section h2 {
+  font-size: clamp(33px, 4vw, 46px);
+}
+.map-section iframe {
+  width: 100%;
+  height: 330px;
+  border: 0;
+  filter: grayscale(0.25) sepia(0.12);
+}
+.map-empty {
+  min-height: 220px;
+  padding: 25px;
+  display: grid;
+  place-items: center;
+  background: #eee5d9;
+  color: #766d63;
+  font-size: 12px;
+  line-height: 1.7;
+  text-align: center;
+}
+.facilities-summary .feature-section {
+  background: transparent;
+  padding: 36px 0;
+}
+.facilities-summary > .text-link {
+  display: flex;
+  width: max-content;
+  margin: 6px auto 15px;
+}
+.training-highlights,
+.trainer-preview,
+.testimonials-section,
+.gallery-preview {
+  padding: 78px 8%;
+}
+.home-cta {
+  position: relative;
+  min-height: 370px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  text-align: left;
+  padding: 0;
+  overflow: hidden;
+}
+.cta-photo {
+  position: absolute;
+  inset: 0;
+}
+.cta-photo:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #302820e8, #30282070);
+}
+.cta-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cta-copy {
+  position: relative;
+  z-index: 1;
+  padding: 55px 11%;
+}
+.home-cta .section-kicker {
+  color: #dbc1a8;
+}
+.home-cta h2 {
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.14;
+  margin: 18px 0 23px;
+}
+.home-cta h2 em {
+  color: #d1a783;
+}
+.people-section,
+.home-gallery,
+.testimonial-section {
+  padding: 76px 8%;
+}
+.people-section .section-heading,
+.home-gallery .section-heading,
+.testimonial-section .section-heading {
+  max-width: 1120px;
+  margin: 0 auto 28px;
+}
+.people-section .trainer-grid {
+  max-width: 1120px;
+}
+.trainer-avatar-fallback {
+  height: 255px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #e9dfd2, #cdb9a2);
+  color: #78583f;
+}
+.trainer-avatar-fallback span {
+  width: 72px;
+  height: 72px;
+  border: 1px solid #a87b58;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font: 36px "Playfair Display", serif;
+}
+.trainer-card .trainer-qualification {
+  font-weight: 600;
+  color: #6b5948;
+}
+.practice-strip {
+  padding: 58px 9%;
+  background: #e8ded1;
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: center;
+  gap: 35px;
+}
+.practice-strip h2 {
+  font-size: clamp(34px, 4vw, 47px);
+  line-height: 1.12;
+}
+.practice-strip > p {
+  max-width: 400px;
+  color: #74695d;
+  font-size: 12px;
+  line-height: 1.9;
+}
+.gallery-preview-grid {
+  max-width: 1120px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 13px;
+}
+.gallery-preview-grid a {
+  height: 210px;
+  position: relative;
+  overflow: hidden;
+  background: #e8ded1;
+}
+.gallery-preview-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s;
+}
+.gallery-preview-grid a:hover img {
+  transform: scale(1.04);
+}
+.gallery-preview-grid span {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 24px 12px 12px;
+  background: linear-gradient(transparent, #24180dcc);
+  color: #fff;
+  font: 15px "Playfair Display", serif;
+}
+.testimonial-grid {
+  max-width: 1120px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+.testimonial-card {
+  padding: 23px;
+  background: #fff;
+}
+.testimonial-card .quote-mark {
+  display: block;
+  font-size: 51px;
+}
+.testimonial-card blockquote {
+  font: 20px/1.5 "Playfair Display", serif;
+  color: #473d33;
+  margin: 8px 0 22px;
+}
+.testimonial-card figcaption {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 10px;
+}
+.testimonial-card figcaption img {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.testimonial-card figcaption b,
+.testimonial-card figcaption small {
+  display: block;
+}
+.testimonial-card figcaption small {
+  margin-top: 4px;
+  color: #827568;
+}
+.home-gallery .empty-state,
+.testimonial-section .empty-state {
+  max-width: 1120px;
+  margin: auto;
+}
+.nav-open {
+  display: flex;
+}
+.loading-state {
+  padding: 32px;
+  text-align: center;
+  color: #796e62;
+  font-size: 12px;
+}
+.empty-state {
+  min-height: 130px;
+}
+.toast-error {
+  z-index: 50;
+  max-width: calc(100vw - 32px);
+  background: #fcf0ea;
+  color: #9e4e32;
+}
+.toast-message {
+  flex: 1;
+}
+.toast-dismiss {
+  display: grid;
+  place-items: center;
+  border: 0;
+  padding: 2px;
+  background: transparent;
+  color: currentColor;
+  cursor: pointer;
+}
+@media (max-width: 850px) {
+  .main-nav {
+    gap: 13px;
+  }
+  .main-nav a {
+    font-size: 10px;
+  }
+  .image-story {
+    gap: 35px;
+  }
+  .feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .practice-strip {
+    grid-template-columns: 1fr 1fr;
+  }
+  .practice-strip > .text-link {
+    grid-column: 2;
+  }
+  .people-section,
+  .home-gallery,
+  .testimonial-section {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+  .course-detail-card {
+    grid-template-columns: 1fr;
+  }
+  .course-detail-image {
+    min-height: 290px;
+    height: 34vw;
+  }
+}
+@media (max-width: 620px) {
+  .page-intro {
+    padding: 49px 6% 40px;
+  }
+  .page-intro-heading h1 {
+    font-size: clamp(43px, 12vw, 57px);
+  }
+  .image-story {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin: 8px auto 52px;
+    padding: 0 6%;
+  }
+  .image-story-right .image-story-photo {
+    order: 0;
+  }
+  .image-story-photo {
+    height: 270px;
+  }
+  .image-story-copy h2,
+  .catalog-intro h2 {
+    font-size: 37px;
+  }
+  .feature-section,
+  .topic-section,
+  .catalog-section,
+  .program-course-section,
+  .gallery-page-section {
+    padding: 49px 6%;
+  }
+  .feature-grid,
+  .topic-grid {
+    grid-template-columns: 1fr;
+    gap: 11px;
+  }
+  .feature-card {
+    min-height: 0;
+    padding: 20px;
+  }
+  .feature-card > svg {
+    margin: 12px 0 2px;
+  }
+  .topic-card img {
+    height: 220px;
+  }
+  .course-details-section {
+    padding: 0 6% 53px;
+  }
+  .course-detail-image {
+    height: 240px;
+    min-height: 0;
+  }
+  .course-detail-content {
+    padding: 22px;
+  }
+  .course-detail-content h2 {
+    font-size: 25px;
+  }
+  .course-detail-facts {
+    gap: 8px;
+  }
+  .editorial-cta {
+    padding: 55px 18px;
+  }
+  .category-filter {
+    gap: 6px;
+  }
+  .category-filter button {
+    padding: 8px 10px;
+    font-size: 9px;
+  }
+  .gallery-page-section {
+    padding-top: 8px;
+  }
+  .gallery-grid figure {
+    height: 185px;
+  }
+  .admission-steps {
+    margin-top: 52px;
+    padding: 0 7% 55px;
+  }
+  .admission-steps > div {
+    grid-template-columns: 1fr;
+    gap: 19px;
+  }
+  .admission-steps article {
+    padding-top: 13px;
+  }
+  .contact-grid {
+    padding: 0 6%;
+  }
+  .map-section {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 52px auto 60px;
+    padding: 0 7%;
+  }
+  .map-section iframe {
+    height: 260px;
+  }
+  .map-empty {
+    min-height: 190px;
+  }
+  .home-cta {
+    min-height: 360px;
+    grid-template-columns: 1fr;
+  }
+  .cta-copy {
+    padding: 48px 8%;
+  }
+  .training-highlights,
+  .trainer-preview,
+  .testimonials-section,
+  .gallery-preview {
+    padding: 51px 7%;
+  }
+  .people-section,
+  .home-gallery,
+  .testimonial-section {
+    padding: 51px 7%;
+  }
+  .practice-strip {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 45px 8%;
+  }
+  .practice-strip > .text-link {
+    grid-column: auto;
+  }
+  .gallery-preview-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .gallery-preview-grid a {
+    height: 160px;
+  }
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+  .trainer-avatar-fallback {
+    height: 300px;
+  }
+}

@@ -1,0 +1,291 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: 88px;
+  background: rgba(247, 243, 237, 0.94);
+  backdrop-filter: blur(0);
+  -webkit-backdrop-filter: blur(0);
+  transition:
+    height 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    padding 280ms ease,
+    background-color 280ms ease,
+    box-shadow 280ms ease,
+    border-color 280ms ease,
+    backdrop-filter 280ms ease;
+}
+.site-header.is-scrolled {
+  height: 74px;
+  background: rgba(247, 243, 237, 0.84);
+  border-color: rgba(65, 49, 35, 0.08);
+  box-shadow: 0 8px 26px rgba(49, 39, 29, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.2vw, 29px);
+}
+.nav-group {
+  position: relative;
+}
+.nav-group-trigger,
+.nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 0;
+  border: 0;
+  background: transparent;
+  color: #686056;
+  font-size: 11px;
+  white-space: nowrap;
+  transition: color 220ms ease;
+}
+.nav-group-trigger::after,
+.nav-link::after {
+  position: absolute;
+  right: 0;
+  bottom: 4px;
+  left: 0;
+  height: 1px;
+  background: #ad7049;
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.nav-group-trigger:hover,
+.nav-group-trigger.is-active,
+.nav-link:hover,
+.nav-link.is-active {
+  color: #a76c47;
+}
+.nav-group-trigger:focus-visible,
+.nav-link:focus-visible,
+.mobile-toggle:focus-visible,
+.mobile-nav-trigger:focus-visible,
+.header-apply:focus-visible,
+.header-login:focus-visible {
+  outline: 2px solid #ad7049;
+  outline-offset: 4px;
+}
+.nav-group-trigger:hover::after,
+.nav-group-trigger.is-active::after,
+.nav-link:hover::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+.nav-group-trigger svg,
+.mobile-nav-trigger svg {
+  transition: transform 220ms ease;
+}
+.nav-group-trigger svg.is-rotated,
+.mobile-nav-trigger svg.is-rotated {
+  transform: rotate(180deg);
+}
+.nav-dropdown {
+  position: absolute;
+  top: calc(100% + 15px);
+  left: -20px;
+  z-index: 55;
+  width: 230px;
+  padding: 10px;
+  border: 1px solid rgba(95, 73, 52, 0.1);
+  background: #fcfaf7;
+  box-shadow: 0 18px 42px rgba(49, 39, 29, 0.14);
+}
+.nav-dropdown::before {
+  position: absolute;
+  top: -16px;
+  right: 0;
+  left: 0;
+  height: 16px;
+  content: "";
+}
+.nav-dropdown .nav-link {
+  display: flex;
+  padding: 11px 12px;
+  color: #554b41;
+  font-size: 11px;
+}
+.nav-dropdown .nav-link::after {
+  right: 12px;
+  bottom: 6px;
+  left: 12px;
+}
+.header-login .nav-arrow,
+.header-apply .nav-arrow {
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.header-login:hover .nav-arrow,
+.header-apply:hover .nav-arrow {
+  transform: translateX(4px);
+}
+.header-apply {
+  transition:
+    color 220ms ease,
+    background-color 220ms ease,
+    box-shadow 220ms ease,
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.header-apply:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(48, 44, 38, 0.16);
+}
+.mobile-toggle,
+.mobile-nav {
+  display: none;
+}
+.page-transition-shell {
+  min-height: 45vh;
+}
+.page-transition {
+  width: 100%;
+}
+
+@media (max-width: 850px) {
+  .site-header {
+    height: 78px;
+  }
+  .site-header.is-scrolled {
+    height: 68px;
+  }
+  .desktop-nav {
+    display: none;
+  }
+  .mobile-toggle {
+    display: flex;
+    width: 40px;
+    height: 40px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin-left: 4px;
+    padding: 8px;
+    border: 0;
+    background: transparent;
+    color: #332c25;
+  }
+  .mobile-toggle span {
+    display: block;
+    width: 20px;
+    height: 1.5px;
+    background: currentColor;
+    transition:
+      transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+      width 200ms ease;
+  }
+  .mobile-toggle span:first-child {
+    transform: translateY(3.75px) rotate(0);
+  }
+  .mobile-toggle span:last-child {
+    transform: translateY(-3.75px) rotate(0);
+  }
+  .mobile-toggle.is-open span:first-child {
+    transform: translateY(3.75px) rotate(45deg);
+  }
+  .mobile-toggle.is-open span:last-child {
+    transform: translateY(-3.75px) rotate(-45deg);
+  }
+  .mobile-nav {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    z-index: 52;
+    display: flex;
+    max-height: calc(100dvh - 68px);
+    flex-direction: column;
+    gap: 0;
+    overflow: auto;
+    padding: 8px 7% 18px;
+    border-top: 1px solid rgba(65, 49, 35, 0.08);
+    background: rgba(250, 247, 242, 0.98);
+    box-shadow: 0 18px 30px rgba(49, 39, 29, 0.12);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+  .mobile-nav-group {
+    border-bottom: 1px solid rgba(65, 49, 35, 0.1);
+  }
+  .mobile-nav-trigger {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 0;
+    border: 0;
+    background: transparent;
+    color: #554b41;
+    font-size: 13px;
+    text-align: left;
+  }
+  .mobile-subnav {
+    display: grid;
+    gap: 2px;
+    overflow: hidden;
+    padding: 0 0 8px 12px;
+  }
+  .mobile-nav > .nav-link,
+  .mobile-subnav .nav-link {
+    display: flex;
+    padding: 12px 0;
+    font-size: 12px;
+  }
+  .mobile-nav > .nav-link::after,
+  .mobile-subnav .nav-link::after {
+    bottom: 6px;
+  }
+}
+
+@media (max-width: 620px) {
+  .site-header {
+    height: 70px;
+    padding-right: 5%;
+    padding-left: 5%;
+  }
+  .site-header.is-scrolled {
+    height: 64px;
+  }
+  .header-actions {
+    gap: 10px;
+    margin-right: 8px;
+  }
+  .header-login {
+    font-size: 0;
+  }
+  .header-login svg {
+    width: 18px;
+    height: 18px;
+  }
+  .header-actions .header-apply {
+    padding: 10px 12px;
+    font-size: 9px;
+  }
+  .mobile-nav {
+    max-height: calc(100dvh - 64px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header,
+  .nav-group-trigger,
+  .nav-link,
+  .nav-group-trigger::after,
+  .nav-link::after,
+  .nav-group-trigger svg,
+  .mobile-nav-trigger svg,
+  .header-login .nav-arrow,
+  .header-apply .nav-arrow,
+  .header-apply,
+  .mobile-toggle span {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
